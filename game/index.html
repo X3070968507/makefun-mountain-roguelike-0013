@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#10151d; color:#e8e2d0; font-family:ui-monospace,Menlo,Consolas,monospace; }
+  #app { width:1280px; height:720px; margin:0 auto; padding:14px 18px; background:radial-gradient(900px 500px at 30% 0%, #223148, #10151d 70%); overflow:hidden; }
+  header { display:flex; justify-content:space-between; align-items:baseline; border-bottom:2px solid #c9a44c; padding-bottom:6px; }
+  h1 { margin:0; font-size:27px; letter-spacing:2px; color:#f3d98b; }
+  #sub { color:#a9c3d9; font-size:14px; }
+  main { display:flex; gap:16px; margin-top:10px; }
+  #mapwrap { flex:0 0 820px; }
+  #map { margin:0; font-size:16.5px; line-height:1.08; letter-spacing:1px; background:#0a0e14; border:1px solid #43536b; border-radius:8px; padding:10px 12px; white-space:pre; }
+  #banner { min-height:30px; margin-top:8px; font-size:17px; color:#ffd97a; }
+  #log { font-size:14.5px; line-height:1.35; color:#cfe0ef; min-height:78px; }
+  aside { flex:1; background:#161e2a; border:1px solid #43536b; border-radius:8px; padding:10px 13px; font-size:13.5px; line-height:1.32; }
+  aside h2 { margin:6px 0 2px; font-size:14.5px; color:#f3d98b; letter-spacing:1px; }
+  aside h2:first-child { margin-top:0; }
+  .quest { color:#ffe9a8; } .clue { color:#9fd8c9; } .danger { color:#ff9d8a; }
+  .choice { background:#1e2a3d; border-left:4px solid #c9a44c; padding:4px 7px; margin:4px 0; }
+  .gear-on { color:#b7e4a8; } .gear-off { color:#77879b; }
+  footer { margin-top:6px; font-size:13.5px; color:#93a7bd; display:flex; justify-content:space-between; }
+  b.key { color:#fff; background:#33445e; border-radius:4px; padding:0 5px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header><h1>WHEN THE MOUNTAIN CALLS</h1><div id="sub">an ASCII roguelike · nine regions · one @ · keyboard turns</div></header>
+  <main>
+    <section id="mapwrap"><pre id="map"></pre><div id="banner"></div><div id="log"></div></section>
+    <aside id="panel"></aside>
+  </main>
+  <footer><span id="controls"></span><span>Original ASCII art &amp; code; no external assets.</span></footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
